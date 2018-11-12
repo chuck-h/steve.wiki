@@ -22,5 +22,7 @@ It should be noted that this architecture does not exactly match the example sce
 1. it does not rely on a separate Central System to provide ChargePointMax profiles
 1. it manages authentication and logging locally
 
+The "business logic" of this load management program deals with an installation in which the electrical feeder circuit capacity is insufficient to operate all charge points simultaneously at full power. Its responsibility is to allocate available current to the connected vehicles in such a way that no circuit is overloaded. There are many factors that could contribute to optimal allocation, if they are known. For example, the vehicle state of charge, expected departure time, maximum charge rate capability, customer priority, and non-EV power usage on shared electrical feeders could be considered. To this end, the load management program maintains a configuration database including some table data that should be synchronized with Steve.
+
 
 
