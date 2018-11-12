@@ -15,7 +15,7 @@ In this architecture, a separate software component, the load manager, is respon
 
 In addition, these secondary capabilities are useful:
 1.  The ability for the load manager to read per-vehicle offered current (as a confirmation of its setting)
-1.  The ability for the load manager to set default offered current settings which will apply within the charging station during fault conditions (e.g. loss of communication, power failure at Local Controller)
+1.  The ability for the load manager to set and confirm default offered current settings which will apply within the charging station during fault conditions (e.g. loss of communication, power failure at Local Controller)
 
 It should be noted that this architecture does not exactly match the example scenario of the OCPP1.6 specification, in that the Local Controller is more self-contained:
 1. it offers direct web-based UI
