@@ -1,15 +1,15 @@
-# Steve-smartcharge wiki
+# SteVe-smartcharge wiki
 
-This fork of [Steve](https://github.com/RWTH-i5-IDSG/steve) supports development of OCPP smart charging use cases.
+This fork of [SteVe](https://github.com/RWTH-i5-IDSG/steve) supports development of OCPP smart charging use cases.
 
 The initial focus is on local smart charging intended for "load management" under OCPP1.6J. A conceptual example of this topology is given in the OCPP1.6 specification section 3.13:
 ![](https://github.com/chuck-h/steve/blob/smartcharge/devdocs/fig9.png)
 
-In this initial use case Steve will be a component of the Local Controller. 
+In this initial use case SteVe will be a component of the Local Controller. 
 
 ![](https://github.com/chuck-h/steve/blob/smartcharge/devdocs/LoadManagedSteve.png)
 
-In this architecture, a separate software component, the load manager, is responsible for smart charging "business logic". Its interface to Steve comprises two primary functions:
+In this architecture, a separate software component, the load manager, is responsible for smart charging "business logic". Its interface to SteVe comprises two primary functions:
 1.  The ability for the load manager to read per-vehicle current consumption on a real-time basis (several times per minute)
 1.  The ability for the load manager to set per-vehicle "offered current" (J1772 pilot signal value)
 
