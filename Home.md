@@ -8,3 +8,19 @@ The initial focus is on local smart charging intended for "load management" unde
 In this initial use case Steve will be a component of the Local Controller. 
 
 ![](https://github.com/chuck-h/steve/blob/smartcharge/devdocs/LoadManagedSteve.png)
+
+In this architecture, a separate software component, the load manager, is responsible for smart charging "business logic". Its interface to Steve comprises two primary functions:
+1.  The ability for the load manager to read per-vehicle current consumption on a real-time basis (several times per minute)
+1.  The ability for the load manager to set per-vehicle "offered current" (J1772 pilot signal value)
+
+In addition, these secondary capabilities are useful:
+1.  The ability for the load manager to read per-vehicle offered current (as a confirmation of its setting)
+1.  The ability for the load manager to set default offered current settings which will apply within the charging station during fault conditions (e.g. loss of communication, power failure at Local Controller)
+
+It should be noted that this architecture does not exactly match the example scenario of the OCPP1.6 specification, in that the Local Controller is more self-contained:
+1. it offers direct web-based UI
+1. it does not rely on a separate Central System to provide ChargePointMax profiles
+1. it manages authentication and logging locally
+
+
+
